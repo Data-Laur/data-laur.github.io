@@ -65,7 +65,6 @@
   }
   .section-note { color: var(--muted); margin: 0 0 22px; }
   .grid { display: grid; gap: 24px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
-  .grid.one { grid-template-columns: 1fr; }
   #more .grid { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
   .card {
     background: var(--card); border: 1px solid var(--line);
@@ -95,7 +94,6 @@
   }
   .links a:hover { background: var(--teal); color: #FFFFFF; }
   .shot { width: 100%; border-radius: 10px; border: 1px solid var(--line); margin: 4px 0 14px; display: block; }
-  .soon { border-style: dashed; border-width: 2px; }
 
   footer { text-align: center; color: var(--muted); font-size: 0.9rem; padding: 24px 0 40px; }
 
@@ -129,7 +127,6 @@
 <nav>
   <div class="wrap">
     <a href="#featured">Featured</a>
-    <a href="#coming-soon">Coming soon</a>
     <a href="#more">More work</a>
   </div>
 </nav>
@@ -141,6 +138,20 @@
     <section id="featured">
       <h2>Featured</h2>
       <div class="grid">
+
+        <article class="card">
+          <div class="badges">
+            <span class="badge">Climatebase Fellowship Capstone</span>
+            <span class="tag">ML · Data centers · Waste heat · Deployed app</span>
+          </div>
+          <h3>Thermal Intelligence</h3>
+          <p>HeatIQ helps engineers, managers and sustainability teams judge whether a data center's waste heat is ready to reuse. A–F readiness grade, what the heat costs once it's piped to the building that buys it, CO₂ avoided, and an XGBoost forecast explained with SHAP. Built on ORNL Frontier data; deployed to Azure with Docker and CI/CD.</p>
+          <p class="data"><strong>Data:</strong> Frontier supercomputer operations data from Oak Ridge National Laboratory.</p>
+          <div class="links">
+            <a href="https://heatiq.gentlecoast-7d1906c2.swedencentral.azurecontainerapps.io/dashboard" target="_blank" rel="noopener">Live app</a>
+            <a href="https://github.com/Data-Laur/thermal-intelligence-hpc" target="_blank" rel="noopener">Code</a>
+          </div>
+        </article>
 
         <article class="card">
           <div class="badges"><span class="tag">ML · Buildings · Cooling · Deployed app</span></div>
@@ -234,23 +245,6 @@
           </div>
         </article>
 
-      </div>
-    </section>
-
-    <!-- COMING SOON -->
-    <section id="coming-soon">
-      <h2>Coming soon</h2>
-      <div class="grid one">
-        <article class="card soon">
-          <div class="badges">
-            <span class="badge">Climatebase Fellowship Capstone</span>
-            <span class="badge">In progress · Early December 2026</span>
-            <span class="tag">Data centers · Waste heat</span>
-          </div>
-          <h3>Thermal Intelligence</h3>
-          <p>Predicts how much heat a high-performance data center gives off, using Oak Ridge's Frontier supercomputer data, and scores which sites are good candidates to reuse it. The site scorecard reports what a community gets back: energy recoverable, homes heated, and CO2 avoided, with a Boston district energy case study.</p>
-        <p class="data"><strong>Data:</strong> Frontier supercomputer operations data from Oak Ridge National Laboratory.</p>
-          </article>
       </div>
     </section>
 

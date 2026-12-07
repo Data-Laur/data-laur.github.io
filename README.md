@@ -5,6 +5,8 @@
 Data science, AI, and strategy for operations, energy, and the business decisions in between. MS Data Science & AI, Boston University, December 2026.
 
 ## Featured projects
+- **Thermal Intelligence:** HeatIQ, an app that grades whether a data center's waste heat is ready to reuse (Climatebase Fellowship capstone)
+- **Cooling Check:** flags buildings using more chilled water than the weather explains
 - **Heat Check:** finds which buildings waste heat and what to fix first
 - **Project Zero-Watt:** AI-driven sleep scheduling for 5G towers
 - **TaskRabbit Select:** pricing analysis and a premium product proposal
